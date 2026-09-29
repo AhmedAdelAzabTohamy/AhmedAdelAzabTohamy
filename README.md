@@ -1,75 +1,78 @@
+<h1 align="center">Hi, I'm Ahmed Adel Azab</h1>
+<h3 align="center">Software Testing Engineer @ NTRA | Manual Testing & Manual API Testing</h3>
+
 <p align="center">
-  <a href="https://www.google.com.eg/search?q=Ahmed+Adel+NTRA">
-    <img src="https://img.shields.io/badge/Software Tester 🇪🇬-272730?style=flat-square&logo=github" style="height:32px; object-fit:contain;"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=AhmedAdelAzabTohamy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<h1 align="center">Hi, I'm Ahmed Adel</h1>
-<h2 align="center">Software Tester @ NTRA | Manual & API Testing </h2>
-<br>
-
-
-
-  <p align="center">
-    <a href="https://www.google.com.eg/search?q=Ahmed+Hemeda"> <!-- Google Me -->
-      <img src="https://readme-typing-svg.herokuapp.com/?lines=Follow%20to%20get%20New%20Updates;Check%20my%20Popular%20Repositories&font=Bold%20Code&center=true&color=30F050&pause=2000"></a>
-  </p>
-
-  <p>
-    <a href="https://www.google.com.eg/search?q=A-Hemeda"> <!-- Google Me -->
-      <img src="https://komarev.com/ghpvc/?username=a-hemeda&style=flat&color=3010A0" style="height:30px; object-fit:contain;"/></a>
-  </p>
-
-  <p>
-    <a href="https://drive.google.com/file/d/15CZySOAcDnBuHWVc86JiDXuaIfGfI4D0/view?usp=sharing">
-      <img src="https://img.shields.io/badge/My CV-005520?style=flat-square&logo=googledrive&logoColor=white" style="height:34px; object-fit:contain;"/></a> &nbsp;
-    <a href="">
-      <img src="https://img.shields.io/badge/My Portfolio-003580?style=flat-square&logo=linkfire&logoColor=white" style="height:34px; object-fit:contain;"/></a>
-  </p>
-
----
-
-### 📤 Connect with Me
-
-  <a href="mailto:ahmed.adelazab202@gmail.com">
-      <img src="https://static.wikia.nocookie.net/google/images/7/72/Logo-gmail.png/revision/latest/thumbnail/width/360/height/360?cb=20201214214241" height="50"/></a> &nbsp;
-    <a href="https://www.linkedin.com/in/ahmed-adel-azab/">
-   <img src="https://www.iconpacks.net/icons/1/free-linkedin-icon-130-thumb.png" height="50"/></a> &nbsp;
+<p align="center">
+  <a href="mailto:ahmed.adelazab202@gmail.com"><img src="https://img.shields.io/badge/Email-ahmed.adelazab202@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-adel-azab/"><img src="https://img.shields.io/badge/LinkedIn-ahmed--adel--azab-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/AhmedAdelAzabTohamy"><img src="https://img.shields.io/badge/GitHub-AhmedAdelAzabTohamy-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
-### 🛠️ Top Technical Skills & Tools
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="40" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="40" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" height="40" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=azure" height="40" alt="azure logo"  />
-</div>
+### About Me
 
-#### 🔹 Areas of Expertise:
-- ✅ Manual Testing & Test Case Design  
-- ✅ API Testing with **Postman**  
-- ✅ Performance Testing using **Apache JMeter**  
-- ✅ Bug Tracking with **Jira** & **Trello**  
-- ✅ Database Testing (SQL Queries, Validation)  
-- ✅ Test Documentation & Reporting  
+ISTQB-certified **Software Testing Engineer** focused on **Manual Functional Testing** and **Manual REST API Testing**.
+
+I work on validating business workflows, designing and executing test cases, reporting defects, and checking frontend/backend integration quality in Agile/Scrum teams.
+
+**Certifications**
+- ISTQB Certified Tester Foundation Level (CTFL) v4
+- ISTQB Certified Tester – Mobile Application Testing (CT-MAT)
 
 ---
-![Snake Animation](https://github.com/A-Hemeda/A-Hemeda/blob/output/snake-dark.svg)
+
+### Core Skills
+
+**Manual Testing**
+- Test Case Design & Execution
+- Functional, Regression, Exploratory, Integration & Negative Testing
+- Requirements Analysis
+- Defect Reporting & Lifecycle Tracking
+
+**API Testing (Manual)**
+- REST API Testing with **Postman** & **Swagger/OpenAPI**
+- Status codes, JSON payloads, request/response validation
+- Positive & Negative API scenarios
+- Frontend/Backend integration checks
+
+**Tools & Process**
+- Jira · Zephyr Scale · Trello · Postman · Swagger
+- SDLC · STLC · Agile/Scrum
+
 ---
 
-### 💬 About Me
-I’m **Ahmed Adel**, a **Software Testing Engineer at NTRA**, passionate about ensuring software quality through effective test planning, execution, and automation tools.  
-I enjoy learning new testing frameworks and contributing to reliable, high-quality software releases.
+### Featured Projects
+
+| Project | Focus | Link |
+| --- | --- | --- |
+| **TMDB API Testing (Postman)** | Manual API testing: search, movie details, popular movies, discover, watchlist | [tmdb-api-testing-postman](https://github.com/AhmedAdelAzabTohamy/tmdb-api-testing-postman) |
+| **Playwright Practices** | Personal practice for locators, page objects, and end-to-end UI flows | [PlaywrightPractices](https://github.com/AhmedAdelAzabTohamy/PlaywrightPractices) |
+
+> Main professional focus: **Manual QA + Manual API Testing**. Playwright practice is learning/personal practice.
 
 ---
+
+### Experience Snapshot
+
+- **Software Testing Engineer — NTRA** (Present)  
+  Manual testing and API validation for enterprise telecom regulatory systems, including workflow, permissions, and release readiness checks.
+
+- **Software Testing Engineer — Wolf Software**  
+  End-to-end manual testing for e-commerce flows (product, cart, checkout, payment) with REST API validation in Postman.
+
+---
+
+### Connect
+
+- Email: [ahmed.adelazab202@gmail.com](mailto:ahmed.adelazab202@gmail.com)
+- LinkedIn: [linkedin.com/in/ahmed-adel-azab](https://www.linkedin.com/in/ahmed-adel-azab/)
+- Location: Giza, Egypt
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AhmedAdelAzabTohamy&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedAdelAzabTohamy&layout=compact&theme=default&hide_border=true" alt="Top languages" height="160" />
+</p>
